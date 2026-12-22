@@ -1,0 +1,29 @@
+{
+  "name": "w9-pdf-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to audit IRS Form W-9 PDFs for Rev. March 2024 form version, unflattened AcroForm fields, exposed SSN/EIN strings, metadata leaks, and incremental %%EOF revisions.",
+  "type": "module",
+  "bin": {
+    "w9-pdf-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "w9",
+    "irs-w9",
+    "pdf",
+    "tax",
+    "1099",
+    "acroform",
+    "privacy",
+    "audit",
+    "cli"
+  ],
+  "author": "PDFFields (https://www.pdffields.com)",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/fill-w9-pdf",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
